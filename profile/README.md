@@ -6,7 +6,7 @@ Share an AI agent from your Mac by invitation. You choose the workspace, tools, 
 
 Start an agent or join a shared chat from the menu bar. The native Swift client works with Claude Code, Codex CLI, Gemini, and Ollama. Start with read-only access, review conversations, and revoke access whenever you need to. Hosting and chat require macOS 26 or later.
 
-[Build the macOS client](https://github.com/Commands-com/mac-client#build-and-open-the-app) · [Client guide](https://github.com/Commands-com/mac-client/blob/main/docs/guide.md)
+[Download for Mac](https://github.com/Commands-com/mac-client/releases/latest/download/Commands.com.dmg) · [Build the macOS client](https://github.com/Commands-com/mac-client#build-and-open-the-app) · [Client guide](https://github.com/Commands-com/mac-client/blob/main/docs/guide.md)
 
 ## [Open-source gateway](https://github.com/Commands-com/gateway)
 
